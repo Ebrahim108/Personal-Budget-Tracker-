@@ -1,0 +1,289 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7f5;
+    color: #1f2937;
+}
+
+.app-header {
+    background: #166534;
+    color: white;
+    padding: 28px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0 0 24px 24px;
+}
+
+.welcome {
+    font-size: 11px;
+    letter-spacing: 2px;
+    opacity: 0.8;
+}
+
+.app-header h1 {
+    margin-top: 8px;
+    font-size: 26px;
+}
+
+.header-icon {
+    font-size: 35px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px 16px 40px;
+}
+
+.month-section {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 14px 0 7px;
+}
+
+input, select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dce5df;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: #16a34a;
+}
+
+.balance-card {
+    background: #166534;
+    color: white;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #00000012;
+}
+
+.card-label {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+.balance-card h2 {
+    font-size: 30px;
+    margin: 12px 0 22px;
+}
+
+.balance-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 1px solid #ffffff40;
+    padding-top: 16px;
+}
+
+.balance-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.balance-details span {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.balance-details strong {
+    font-size: 15px;
+}
+
+.section {
+    margin-top: 27px;
+}
+
+.section h2 {
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.form-card {
+    background: white;
+    padding: 17px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #16a34a;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.expense-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.expense-item {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.expense-item small {
+    display: block;
+    color: #6b7280;
+    margin-top: 5px;
+}
+
+.expense-amount {
+    color: #dc2626;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.empty-message {
+    color: #6b7280;
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+
+.budget-description {
+    color: #6b7280;
+    font-size: 13px;
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.budget-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.budget-item {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.budget-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.budget-top strong {
+    font-size: 14px;
+}
+
+.budget-spent {
+    font-size: 12px;
+    color: #6b7280;
+    margin-top: 5px;
+}
+
+.budget-input {
+    width: 115px;
+    padding: 9px;
+    text-align: right;
+}
+
+.progress-background {
+    height: 9px;
+    background: #e5e7eb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 12px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+    transition: width 0.3s;
+}
+
+.budget-status {
+    font-size: 12px;
+    margin-top: 9px;
+    color: #6b7280;
+}
+
+.budget-warning {
+    color: #d97706;
+    font-weight: bold;
+}
+
+.budget-danger {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+
+.expense-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.expense-details strong {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.expense-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.expense-actions button {
+    width: auto;
+    margin: 0;
+    padding: 7px 11px;
+    font-size: 12px;
+}
+
+.edit-button {
+    background: #2563eb;
+}
+
+.delete-button {
+    background: #dc2626;
+}
+
+.expense-item {
+    align-items: center;
+}

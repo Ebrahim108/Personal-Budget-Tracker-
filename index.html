@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#166534">\n    <meta name="mobile-web-app-capable" content="yes">\n    <meta name="apple-mobile-web-app-capable" content="yes">\n    <meta name="apple-mobile-web-app-status-bar-style" content="default">\n    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="manifest" href="manifest.json">
+
+    <title>My Budget</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="app-header">
+        <div>
+            <p class="welcome">PERSONAL FINANCE</p>
+            <h1>My Budget</h1>
+        </div>
+
+        <div class="header-icon">💰</div>
+    </header>
+
+    <main class="container">
+
+        <section class="month-section">
+            <label for="month">Select month</label>
+            <input type="month" id="month">
+        </section>
+
+        <section class="balance-card">
+            <p class="card-label">Money Left</p>
+            <h2 id="moneyLeft">0.00 EGP</h2>
+
+            <div class="balance-details">
+                <div>
+                    <span>Total Income</span>
+                    <strong id="totalIncome">0.00</strong>
+                </div>
+
+                <div>
+                    <span>Total Expenses</span>
+                    <strong id="totalExpenses">0.00</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>My Income</h2>
+
+            <div class="form-card">
+                <label for="salary">Monthly Salary (EGP)</label>
+                <input
+                    type="number"
+                    id="salary"
+                    placeholder="Enter your salary"
+                    min="0"
+                >
+
+                <label for="otherIncome">Other Income (EGP)</label>
+                <input
+                    type="number"
+                    id="otherIncome"
+                    placeholder="Enter other income"
+                    min="0"
+                >
+
+                <button id="saveIncome">Save Income</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Add Expense</h2>
+
+            <div class="form-card">
+
+                <label for="description">Description</label>
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="e.g. Grocery shopping"
+                >
+
+                <label for="amount">Amount (EGP)</label>
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Enter amount"
+                    min="0.01"
+                    step="0.01"
+                >
+
+                <label for="category">Category</label>
+                <select id="category">
+                    <option value="">Choose category</option>
+                    <option>Food & Groceries</option>
+                    <option>Transportation</option>
+                    <option>Bills & Utilities</option>
+                    <option>Rent</option>
+                    <option>Shopping</option>
+                    <option>Health</option>
+                    <option>Entertainment</option>
+                    <option>Family</option>
+                    <option>Savings</option>
+                    <option>Debt & Installments</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="expenseDate">Expense Date</label>
+                <input type="date" id="expenseDate">
+
+                <button id="addExpense">Add Expense</button>
+
+            </div>
+        </section>
+
+    <section class="section">
+    <h2>Category Budgets</h2>
+
+    <p class="budget-description">
+        Set how much you want to spend in each category this month.
+    </p>
+
+    <div id="categoryBudgets" class="budget-list"></div>
+
+    <button id="saveBudgets">Save Category Limits</button>
+    </section>
+
+
+        <section class="section">
+            <h2>Recent Expenses</h2>
+
+            <div id="expenseList" class="expense-list">
+                <p class="empty-message">No expenses recorded yet.</p>
+            </div>
+        </section>
+
+<section class="section">
+    <h2>Backup & Restore</h2>
+
+    <div class="form-card">
+        <p class="budget-description">
+            Keep a backup of your budget data so you can restore it later.
+        </p>
+
+        <button id="exportBackup">
+            Download Backup
+        </button>
+
+        <label for="importBackup">Restore Backup</label>
+        <input
+            type="file"
+            id="importBackup"
+            accept=".json,application/json"
+        >
+    </div>
+</section>
+
+
+    </main>
+
+    <script src="app.js"></script>\n    <script>\n        if ("serviceWorker" in navigator) {\n            window.addEventListener("load", () => {\n                navigator.serviceWorker.register("./service-worker.js")\n                    .catch(error => console.error("Service worker registration failed:", error));\n            });\n        }\n    </script>
+
+</body>
+</html>
